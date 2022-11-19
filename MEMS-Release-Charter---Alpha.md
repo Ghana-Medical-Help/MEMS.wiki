@@ -1,0 +1,19 @@
+## Vision
+This charter hopes to define the design intent of the MEMS application alpha release. The following statements are meant to guide development and planning:  
+
+* Users shall have the ability to view a basic dashboard overviewing medical inventory and institute statistics.  
+* Users shall have the ability to create medical assets records. 
+* Users shall have the ability to add new vendors, manufacturers, models and locations to assign them to medical assets.  
+* Users shall have the ability to view and edit records within the institutes inventory.  
+
+## Requirements and Specifications 
+Indexing the charter vision, the requirements and specification for Release Alpha can be found here - [Link](https://1drv.ms/w/s!AIyt_5MLLrQsi6hh)
+
+## Visual Designs 
+All the visual designs for Release Alpha can be found here - [link](https://www.figma.com/file/3RZaloPTGo1Qe8rCp5Vv55/MEMS-UI-Design?node-id=0%3A1)
+
+## Release Milestones
+
+## Document Repository
+* [Backend Architecture](https://1drv.ms/u/s!Aoyt_5MLLrQsi9Iw3Ktv4353Rs3axw?e=yBTxgI)
+* [Sprints](https://1drv.ms/u/s!Aoyt_5MLLrQsi68wzI6AR0NmPgJlig?e=CUq1wy)
