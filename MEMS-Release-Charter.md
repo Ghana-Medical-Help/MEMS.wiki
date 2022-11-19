@@ -1,3 +1,5 @@
+# Release Alpha
+
 ## Vision
 This charter hopes to define the design intent of the MEMS application alpha release. The following statements are meant to guide development and planning:  
 
