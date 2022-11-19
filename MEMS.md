@@ -8,7 +8,7 @@ A similar evolution of medical device inventory systems was not witness within l
 
 The need to democratise medical device inventory solutions is ever present as such technologies have the means to greatly improve the delivery of care within every section of healthcare. Thus, in collaboration with Ghana Medical Help and Reveal IQ Pvt we hope to develop a tool that anyone can deploy within their facility, requiring minimal hardware and technical knowledge. In addition, the MEMS project will be release with an Open-Source non-commercial license, removing any financial barriers for implementation within healthcare institution 
 
-## Development Pillars
+# Development Pillars
 * **Open-Source at heart**: This project has been built to be licensed as an open-source non-commercial application that any individual or institution can implement for free. In addition, we hope to leverage the wider software development community to maintain and support this project. 
 
 * **Simplified Development Framework:** The architecture of this project is solely based on JavaScript and other OpenSource libraries. We hope to make the code easily accessible for anyone to learn and contribute new features.
