@@ -7,7 +7,9 @@ Dev Time - 11 Weeks
 Dev Sprints - 3 Sprint Till April 22
 Testing - APRIL 22 to MAY -06 
 
-Sprint 1 - Record Creation 
+Sprint 1 - Record Creation
+Deadline: 3/23/2023
+
 1. Functional New Asset Page (Drop Downs) [2] @ED
 2. Select Clinical Engineering Users - API 
 3. Verify FIND API can lookup Model, Manufacturer, Facility, Department, Vendor [ 1 ] @IRUSHA
@@ -19,6 +21,11 @@ Sprint 1 - Record Creation
 
 
 Sprint 2- Infrastructure ( AWS ) + Application Scaling (50 Users) + Bug Squash 
+Deadline: 4/13/23
 
 
 Sprint 3 - New Feature Inventory Dashboard
+Deadline: 5/4/23
+
+Sprint 4 - Testing and Bug Squash
+Deadline - 5/114/23
