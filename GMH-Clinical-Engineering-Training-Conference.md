@@ -23,6 +23,13 @@ Testing - APRIL 22 to MAY -06
 ## Sprint 2- Infrastructure ( AWS ) + Application Scaling (50 Users) + Bug Squash 
 ### Deadline: 4/13/23
 
+1. Production Instance of AWS Server [HIGH]
+1. MongoDB Encryption SSL Certification [MEDIUM]
+1. [API] Multi Entry of Assets API Supports @Akshay [HIGH]
+1. [API] FindRecords API using _id match @Irusha [HIGH]
+1. [ARCHITECTURE] Update with reveal foundation v0.2.1 @Irusha and @Akshay [HIGH]
+1. [DOCUMENTATION] Document steps to launch production server @iruhsa [LOW] 
+1. Data Migration - Model, Equipment, Manufacturer @Irusha and @Martin [LOW]
 
 ## Sprint 3 - New Feature Inventory Dashboard
 ### Deadline: 5/4/23
