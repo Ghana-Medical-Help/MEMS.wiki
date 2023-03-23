@@ -30,9 +30,16 @@ Testing - APRIL 22 to MAY -06
 1. [ARCHITECTURE] Update with reveal foundation v0.2.1 @Irusha and @Akshay [HIGH]
 1. [DOCUMENTATION] Document steps to launch production server @iruhsa [LOW] 
 1. Data Migration - Model, Equipment, Manufacturer @Irusha and @Martin [LOW]
+1. [ARCHITECTURE] Add a library for locational data @akshay [HIGH]
+1. [API] FindUsers API @akshay [HIGH]
+1. [UI] Selecting location data @ed [HIGH]
+1. [UI] Selecting Clinical Engineer @ed [HIGH]
+1. [UI] Implementation success and failure pages @ed [HIGH]
+1. [UI] Table to display equipment records  @ed [HIGH]
+
 
 ## Sprint 3 - New Feature Inventory Dashboard
 ### Deadline: 5/4/23
 
 ## Sprint 4 - Testing and Bug Squash
-### Deadline - 5/114/23
+### Deadline - 5/14/23
