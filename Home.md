@@ -1,4 +1,7 @@
-# 💼 Project Overview 
+# 🏆 Mission Statement 
+MEMS aims to address the digital divide for medical equipment maintenance by providing an opensource platform that can be implemented within any clinical engineering department agnostic of financial and technical resources.    
+
+# 💼 Overview 
 
 Medical devices have become integral to the delivery of modern healthcare, as they are relied upon to provide life supporting, diagnostic or therapeutic guidance. From simple devices such as thermometers to large capital equipment such CT scanners require routine calibration, verification, and validation to ensure optimal functionality. An erroneous reading or delivery of therapy could lead to patient harm or death. The upkeep of such medical device often falls within the preview of the Clinical Engineering department.  
 
