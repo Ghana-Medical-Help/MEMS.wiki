@@ -18,7 +18,7 @@ The need to democratise medical device inventory solutions is ever present as su
 
 * **Low-Resourced Implementation:** MEMS shall be accessible for any individual and healthcare institute regardless of their size or recourses. It will be designed to run on minimal hardware requirements to reduce or eliminate the burden on limited resourced healthcare institutes.  
 
-# The Team
+# 🔨 The Team
 * Adith Syam  
 * Akshay Puli  
 * Bill Gentels
@@ -26,6 +26,7 @@ The need to democratise medical device inventory solutions is ever present as su
 * Edward Opoku-Agyemang 
 * Martin Poulin
 * Jay Anand
+* Irusha 
 
 # ℹ️ How Can You Support?  
 This project is run by a team of volunteers who are dedicated to addressing the digital divide in healthcare. Each one of us brings their unique set of skills and experiences to further the goal to publish opensource tools and resources that have the potential to catapult healthcare facilities into the digital realm. 
