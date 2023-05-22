@@ -1,6 +1,4 @@
-# Release Alpha (Version 0.X)
-
-## Vision
+## Goal
 This charter hopes to define the design intent of the MEMS application alpha release. The following statements are meant to guide development and planning:  
 
 * Users shall have the ability to view a basic dashboard overviewing medical inventory and institute statistics.  
