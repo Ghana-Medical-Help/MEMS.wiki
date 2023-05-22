@@ -16,6 +16,22 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
 
 ## Release Milestones
 
+* Version 0.3
+  * New integrated vendor form
+  * API Restart Bug Fix
+  * **Release: 18-Jun-2023**
+
+* Version 0.4
+  * New Asset form 
+  * Minor Update to Dashboard
+  * Bug fix Vendor Form
+  * **Release: 09-Jul-2023**
+
+* Version 0.5
+  * New Asset form 
+  * Minor Update to Dashboard
+  * **Release: 30-Jul-2023**
+
 ## Document Repository
 * [Backend Architecture](https://1drv.ms/u/s!Aoyt_5MLLrQsi9Iw3Ktv4353Rs3axw?e=yBTxgI)
 * [Sprints](https://1drv.ms/u/s!Aoyt_5MLLrQsi68wzI6AR0NmPgJlig?e=CUq1wy)
