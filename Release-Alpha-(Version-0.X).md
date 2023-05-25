@@ -26,8 +26,9 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
   * **Release: 09-Jul-2023**
 
 * Version 0.5
-  * New Asset form 
-  * Minor Update to Dashboard
+  * Export assets from MEMS
+  * Import Assets from Access DB
+  * Introduce User Group Controls
   * **Release: 30-Jul-2023**
 
 ## Document Repository
