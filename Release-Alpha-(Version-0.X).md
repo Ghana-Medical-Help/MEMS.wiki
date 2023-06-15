@@ -16,16 +16,27 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
 
 * Version 0.3
   * New integrated vendor form
-  * API Restart Bug Fix
-  * **Release: 18-Jun-2023**
+    * Manufacturer Information Section - Ability to Select Manufacturer
+    * Manufacturer Information Section - Ability to Select Multiple Manufacturer
+    * Manufacturer Information Section - Ability to Add New Manufacturer
+  * API Restart Bug Fix - Discovery
+  * Process migrate from Reveal Foundation to MEMS
+  * **Release: 06-JUL-2023**
 
 * Version 0.4
+  * New integrated vendor form
+    * Manufacturer Information Section - Ability to display Model Information after Manufacturer Selection
+    * Manufacturer Information Section - Ability to Add New Model
+  * **Release: 20-JUL-2023**
+
+
+* Version 0.X
   * New Asset form 
   * Minor Update to Dashboard
   * Bug fix Vendor Form
   * **Release: 09-Jul-2023**
 
-* Version 0.5
+* Version 0.X
   * Export assets from MEMS
   * Import Assets from Access DB
   * Introduce User Group Controls
