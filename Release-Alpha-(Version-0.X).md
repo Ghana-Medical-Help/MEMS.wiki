@@ -19,6 +19,7 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
     * Manufacturer Information Section - Ability to Select Manufacturer
     * Manufacturer Information Section - Ability to Select Multiple Manufacturer
     * Manufacturer Information Section - Ability to Add New Manufacturer
+  * Revise PR #79
   * API Restart Bug Fix - Discovery
   * Process migrate from Reveal Foundation to MEMS
   * **Release: 06-JUL-2023**
