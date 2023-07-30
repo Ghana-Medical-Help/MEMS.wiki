@@ -16,9 +16,11 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
 
 * Version 0.3
   * New integrated vendor form
-    * Manufacturer Information Section - Ability to Select Manufacturer
+    * Manufacturer Information Section - Ability to Select Manufacturer ✓
     * Manufacturer Information Section - Ability to Select Multiple Manufacturer
     * Manufacturer Information Section - Ability to Add New Manufacturer
+    * Manufacturer Information Section - Ability to display Model Information after Manufacturer Selection ✓
+    * Manufacturer Information Section - Ability to Add New Model
   * Revise PR #79
   * API Restart Bug Fix - Discovery
   * Process migrate from Reveal Foundation to MEMS
@@ -26,8 +28,7 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
 
 * Version 0.4
   * New integrated vendor form
-    * Manufacturer Information Section - Ability to display Model Information after Manufacturer Selection
-    * Manufacturer Information Section - Ability to Add New Model
+
   * **Release: 20-JUL-2023**
 
 
