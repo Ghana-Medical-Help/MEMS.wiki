@@ -24,12 +24,12 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
   * Revise PR #79
   * API Restart Bug Fix - Discovery
   * Process migrate from Reveal Foundation to MEMS
-  * **Release: 06-JUL-2023**
+  * **Release: 06-AUG-2023**
 
 * Version 0.4
   * New integrated vendor form
 
-  * **Release: 20-JUL-2023**
+  * **Release: **
 
 
 * Version 0.X
