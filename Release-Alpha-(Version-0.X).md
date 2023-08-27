@@ -44,9 +44,6 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
   * Minor Fix for Vendor Page 
   * Minor Update to Dashboard
   * Bug fix Vendor Form
-  * **Release: 09-Jul-2023**
-
-* Version 0.X
   * Export assets from MEMS
   * Import Assets from Access DB
   * Introduce User Group Controls
