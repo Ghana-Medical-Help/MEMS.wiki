@@ -27,13 +27,20 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
   * **Release: 06-AUG-2023**
 
 * Version 0.4
-  * New integrated vendor form
-
-  * **Release: **
+  * New Asset Page
+    * Align with Figma Design
+    * Integrate Geography API
+    * Integrate Vendor in Equipment Acquisition Section
+  * Relaunch on AWS
+    * Reestablish Access to AWS
+    * Process for launching on AWS
+    * Ensure that all IDs are in an Object_ID format in the DB
+  * **Release: 09/17/23**
 
 
 * Version 0.X
-  * New Asset form 
+  * Common Folder for API and Client to access DB schema description
+  * Minor Fix for Vendor Page 
   * Minor Update to Dashboard
   * Bug fix Vendor Form
   * **Release: 09-Jul-2023**
@@ -42,6 +49,7 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
   * Export assets from MEMS
   * Import Assets from Access DB
   * Introduce User Group Controls
+  * Animation within Figma Prototype
   * **Release: 30-Jul-2023**
 
 ## Document Repository
