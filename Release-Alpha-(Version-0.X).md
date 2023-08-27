@@ -35,6 +35,7 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
     * Reestablish Access to AWS
     * Process for launching on AWS
     * Ensure that all IDs are in an Object_ID format in the DB
+  * Revised Dashboard Design
   * **Release: 09/17/23**
 
 
