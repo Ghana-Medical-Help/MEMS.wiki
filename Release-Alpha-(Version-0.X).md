@@ -28,21 +28,28 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
 
 * Version 0.4
   * New Asset Page
-    * Align with Figma Design
-    * Integrate Geography API
-    * Integrate Vendor in Equipment Acquisition Section
-  * Relaunch on AWS
-    * Reestablish Access to AWS
-    * Process for launching on AWS
-    * Ensure that all IDs are in an Object_ID format in the DB
+    * Align with Figma Design ✓
+    * Integrate Geography API ✓
+    * Integrate Vendor in Purchase Details ✓
+
   * Revised Dashboard Design
   * **Release: 09/17/23**
 
+* Version 0.5
+   * Revised Asset Page
+   * Align Asset Record with DB schema
+   * New fields New Model Record (Common Name and UMDNS Code)
+   * New Dashboard Design
+  * Relaunch on AWS
+    * Reestablish Access to AWS
+    * Process for launching on AWS
+    * Ensure that all IDs are in an Object_ID format in the DB 
+ * **Release: 10/08/23**
 
 * Version 0.X
+  * Multiple Records created simultaneously
   * Common Folder for API and Client to access DB schema description
   * Minor Fix for Vendor Page 
-  * Minor Update to Dashboard
   * Bug fix Vendor Form
   * Export assets from MEMS
   * Import Assets from Access DB
