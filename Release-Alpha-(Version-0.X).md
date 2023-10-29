@@ -44,20 +44,29 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
  * **Release: 10/08/23**
 
 * Version 0.6
-   * [MP] Advice on the direction for nomenclature integration
-   * [AZ] Align User Needs to Figma Design for the Alpha Release 
-   * [AZ] Connect with Martin and to review the User Needs
-   * [I ] API for displaying unique models and metrics
-   * [EO] Integrate API for Asset List once Model is selected
-   * [EO] Integrate API for Asset Profile
-   * [EO] Asset Page - Fix - User should not be able to add a new model without selecting a manufacturer
-   * [AP] Meet with Martin and Bill to Revise the Poster at 5PM 16-OCT
-   * [AP] Meet with Ed and Irusha for Launching App on AWS at 8AM on the 22-OCT
+   * [IV] API for displaying unique models and metrics ✓
+   * [EO] Integrate API for Asset List once Model is selected ✓
+   * [EO] Integrate API for Asset Profile ✓
+   * [EO] Asset Page - Fix - User should not be able to add a new model without selecting a manufacturer ✓
+   * [AP] Meet with Martin and Bill to Revise the Poster at 5PM 16-OCT ✓
   * Relaunch on AWS
     * Reestablish Access to AWS
     * Process for launching on AWS
-    * Ensure that all IDs are in an Object_ID format in the DB 
+    * Ensure that all IDs are in an Object_ID format in the DB ✓
 *  **Release: 10/29/23**
+
+* Version 0.7
+  * [MP] Advice on the direction for nomenclature integration
+  * [AZ] Align User Needs to Figma Design for the Alpha Release 
+  * [AZ] Connect with Martin, Ed, and Bill to review the User Needs
+  * [ED] BugFix - User should have the ability to select a newly created Manufacturer and Model.
+  * [AP] Launching App on AWS
+  * [ED] BugFix - Department and Facility integration
+  * [AP] Conference readiness meeting w/ ED and AP 11/04/23
+  * [PC] Introduction to Beta requirement strategy 
+  * [EP] Responsiveness of application on mobile
+*  **Release: 11/19/23**
+
 
 
 
