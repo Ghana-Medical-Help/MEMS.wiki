@@ -56,15 +56,15 @@ All the visual designs for Release Alpha can be found here - [link](https://www.
 *  **Release: 10/29/23**
 
 * Version 0.7
-  * [MP] Advice on the direction for nomenclature integration
-  * [AZ] Align User Needs to Figma Design for the Alpha Release 
-  * [AZ] Connect with Martin, Ed, and Bill to review the User Needs
-  * [ED] BugFix - User should have the ability to select a newly created Manufacturer and Model.
+  * [MP] Advice on the direction for nomenclature integration 
+  * [AZ] Align User Needs to Figma Design for the Alpha Release ✓
+  * [AZ] Connect with Martin, Ed, and Bill to review the User Needs ✓
+  * [ED] BugFix - User should have the ability to select a newly created Manufacturer and Model. ✓
   * [AP] Launching App on AWS
   * [ED] BugFix - Department and Facility integration
-  * [AP] Conference readiness meeting w/ ED and AP 11/04/23
-  * [PC] Introduction to Beta requirement strategy 
-  * [EP] Responsiveness of application on mobile
+  * [AP] Conference readiness meeting w/ ED and AP 11/04/23 ✓
+  * [PC] Introduction to Beta requirement strategy  ✓
+  * [EP] Responsiveness of application on mobile ✓
 *  **Release: 11/19/23**
 
 
