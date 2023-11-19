@@ -1,6 +1,6 @@
-### Beta Release
+# Beta Release
 
-### Milestones
+# Milestones
 
 ## Major Timeline
 
