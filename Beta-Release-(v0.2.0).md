@@ -1,4 +1,4 @@
-# Beta Release
+# Release Charter
 
 # Milestones
 
