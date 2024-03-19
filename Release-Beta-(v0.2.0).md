@@ -14,3 +14,4 @@
 
 ## Reference
 1. [Beta Requirement](https://1drv.ms/w/s!Aoyt_5MLLrQsi_pbKgqD_D1YxYMHoA?e=YVC0ed)
+2. [Figma Designs](https://www.figma.com/file/5IfV4SBf28rrnCzAjpnhfU/MEMS-UI?type=design&node-id=0-1&mode=design&t=wJaM01qLKWdT2vUK-0)
