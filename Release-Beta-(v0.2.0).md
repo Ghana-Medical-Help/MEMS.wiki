@@ -4,8 +4,15 @@
 
 ## Goals
 
-* **Q1 2024** - Beta Requirement Released
+* **Q1 2024** - Develop Requirements for 
 * **Q2 2024** - Kickoff Software Development
+* **Q3 2024** 
+  - Parallel capability to document Assets
+    - Capabilities for Field Validation
+    - Ability to Edit in the Inventory
+  - Minimize bugs to document Assets 
+    - Page Scroll issue when zoomed In
+  - Refine Report Generation capabilities 
 
 # Documentation
 
